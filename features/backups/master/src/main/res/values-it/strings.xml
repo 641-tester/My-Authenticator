@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Copyright (c) 2025 Proton AG
+  ~ This file is part of Proton AG and Proton Authenticator.
+  ~
+  ~ Proton Authenticator is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU General Public License as published by
+  ~ the Free Software Foundation, either version 3 of the License, or
+  ~ (at your option) any later version.
+  ~
+  ~ Proton Authenticator is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+  ~ GNU General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU General Public License
+  ~ along with Proton Authenticator.  If not, see <https://www.gnu.org/licenses/>.
+  -->
+<resources>
+  <string name="backups_screen_title">Backup</string>
+  <string name="backups_automatic_backups_title">Backup automatico</string>
+  <string name="backups_notifications_permission_dialog_title">Notifica di backup</string>
+  <string name="backups_notifications_permission_dialog_explanation">Consenti a Proton Authenticator l\'accesso alle notifiche per ricevere un avviso quando viene effettuato il backup</string>
+  <string name="backups_notifications_permission_dialog_allow">Consenti</string>
+  <string name="backups_notifications_permission_dialog_deny">Ignora (non consigliato)</string>
+  <string name="backups_automatic_backups_location_title">Cartella del backup</string>
+  <string name="backups_frequency_title">Frequenza</string>
+  <string name="backups_frequency_option_daily">Giornaliero</string>
+  <string name="backups_frequency_option_weekly">Settimanale</string>
+  <string name="backups_frequency_option_monthly">Mensile</string>
+  <string name="backups_backup_now_button">Effettua il backup</string>
+  <string name="backups_last_backup_description" comment="Placeholder will be replaced with the date of the last backup (e.g. Last backup: Today, 11:42)">Ultimo backup: %1$s</string>
+  <plurals name="backups_backup_count_description">
+    <item quantity="one">Viene conservato solamente l\'ultimo backup</item>
+    <item quantity="other">Vengono conservati solamente gli ultimi %1$d backup</item>
+  </plurals>
+  <string name="backups_snackbar_message_backup_success">Backup effettuato</string>
+  <string name="backups_snackbar_message_update_error">Modifica delle impostazioni non riuscita</string>
+  <string name="backups_snackbar_message_folder_not_supported">Questa cartella non supporta i backup. Seleziona una posizione diversa.</string>
+  <string name="backups_password_alert_dialog_title">Il backup crittografato è ora disponibile</string>
+  <string name="backups_password_alert_dialog_message">Per una maggiore sicurezza, il backup automatico non crittografato è stato disabilitato. Puoi riattivarlo nelle Impostazioni.</string>
+  <string name="backups_password_alert_dialog_warning">Hai alcuni backup sul tuo dispositivo. Assicurati di rimuoverli.</string>
+  <string name="backups_password_alert_dialog_got_it">Capito</string>
+</resources>

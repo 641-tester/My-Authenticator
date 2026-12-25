@@ -1,0 +1,95 @@
+<!--
+  ~ Copyright (c) 2025 Proton AG
+  ~ This file is part of Proton AG and Proton Authenticator.
+  ~
+  ~ Proton Authenticator is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU General Public License as published by
+  ~ the Free Software Foundation, either version 3 of the License, or
+  ~ (at your option) any later version.
+  ~
+  ~ Proton Authenticator is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+  ~ GNU General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU General Public License
+  ~ along with Proton Authenticator.  If not, see <https://www.gnu.org/licenses/>.
+  -->
+
+<resources>
+    <string name="settings_screen_title">Settings</string>
+
+    <string name="settings_pass_banner_description">Store strong, unique passwords to avoid identity theft and breaches.</string>
+
+    <string name="settings_security_section">Security</string>
+    <string name="settings_security_title_backups">Backups</string>
+    <string name="settings_security_title_sync">Sync between devices</string>
+    <string name="settings_security_description_sync" comment="The placeholder will be replaced with either username or email. (e.g. Account: user@email.com)">Account: %1$s</string>
+    <string name="settings_security_title_lock">App lock</string>
+    <string name="settings_security_title_lock_option_biometric">Biometric</string>
+    <string name="settings_security_title_lock_option_none">None</string>
+    <string name="settings_security_title_hide_codes">Hide codes</string>
+    <string name="settings_security_title_allow_screenshots">Allow screenshots</string>
+    <string name="settings_security_lock_enable_title">Enable Unlock</string>
+    <string name="settings_security_lock_enable_subtitle">App access security will be enabled</string>
+    <string name="settings_security_lock_disable_title">Disable Unlock</string>
+    <string name="settings_security_lock_disable_subtitle">App access security will be disabled</string>
+
+    <string name="settings_appearance_section">Appearance</string>
+    <string name="settings_appearance_title_theme">Theme</string>
+    <string name="settings_appearance_title_theme_option_dark">Dark</string>
+    <string name="settings_appearance_title_theme_option_light">Light</string>
+    <string name="settings_appearance_title_theme_option_system">System</string>
+    <string name="settings_appearance_title_search_bar_position">Search bar position</string>
+    <string name="settings_appearance_title_search_bar_position_option_bottom">Bottom</string>
+    <string name="settings_appearance_title_search_bar_position_option_top">Top</string>
+    <string name="settings_appearance_title_digit_style">Digit style</string>
+    <string name="settings_appearance_title_digit_style_option_plain">Plain</string>
+    <string name="settings_appearance_title_digit_style_option_boxes">Boxes</string>
+    <string name="settings_appearance_title_sorting">Sorting</string>
+    <string name="settings_appearance_title_sorting_option_created_asc">Oldest</string>
+    <string name="settings_appearance_title_sorting_option_created_desc">Newest</string>
+    <string name="settings_appearance_title_sorting_option_issuer_asc">Issuer (A - Z)</string>
+    <string name="settings_appearance_title_sorting_option_issuer_desc">Issuer (Z - A)</string>
+    <string name="settings_appearance_title_sorting_option_manual">Manual</string>
+    <string name="settings_appearance_title_animate_code_change">Animate code change</string>
+
+    <string name="settings_privacy_section">Privacy</string>
+    <string name="settings_privacy_title_web_icons">Use web icons</string>
+
+    <string name="settings_data_management_section">Manage your data</string>
+    <string name="settings_data_management_title_import">Import</string>
+    <string name="settings_data_management_title_export">Export</string>
+
+    <string name="settings_support_section">Support</string>
+    <string name="settings_support_title_how_to">How to use Proton Authenticator</string>
+    <string name="settings_support_title_feedback">Feedback</string>
+
+    <string name="settings_application_section">Application</string>
+    <string name="settings_application_title_view_logs">View logs</string>
+    <string name="settings_application_title_anonymous_telemetry">Share anonymous usage</string>
+    <string name="settings_application_title_anonymous_crashes">Share anonymous crash reports</string>
+
+    <string name="settings_discover_section">Discover Proton</string>
+    <string name="settings_discover_pass_title" translatable="false">Proton Pass</string>
+    <string name="settings_discover_pass_description">Store strong, unique passwords to avoid identity theft and breaches.</string>
+    <string name="settings_discover_vpn_title" translatable="false">Proton VPN</string>
+    <string name="settings_discover_vpn_description">Browse without being tracked and access blocked content.</string>
+    <string name="settings_discover_mail_title" translatable="false">Proton Mail</string>
+    <string name="settings_discover_mail_description">Protect your inbox from spam, tracking, and targeted ads.</string>
+    <string name="settings_discover_calendar_title" translatable="false">Proton Calendar</string>
+    <string name="settings_discover_calendar_description">Organize your schedule and keep your plans to yourself.</string>
+    <string name="settings_discover_drive_title" translatable="false">Proton Drive</string>
+    <string name="settings_discover_drive_description">Give your precious photos and files the safe home they deserve.</string>
+
+    <string name="settings_spread_the_word_section">Spread the word</string>
+    <string name="settings_spread_the_word_title_tell_a_friend">Tell a friend</string>
+    <string name="settings_spread_the_word_title_rate">Rate Proton Authenticator</string>
+    <string name="settings_spread_the_word_share_message">I\'m using Proton Authenticator for secure two-factor authentication. Try it: https://proton.me/authenticator/download</string>
+
+    <string name="settings_app_version" comment="The placeholder will be replaced with the app version number. (e.g. Version 1.0.0)">Version %1$s</string>
+
+    <string name="settings_snackbar_message_anonymous_data_sharing_error">There was an error updating anonymous data sharing</string>
+    <string name="settings_snackbar_message_biometric_error">There was an error authenticating biometric</string>
+    <string name="settings_snackbar_message_update_error">There was an error updating settings</string>
+</resources>

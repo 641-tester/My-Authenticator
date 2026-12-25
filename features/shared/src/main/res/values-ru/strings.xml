@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="warning_undecryptable_entries">Не удалось расшифровать некоторые записи</string>
+  <string name="action_dismiss">Скрыть</string>
+</resources>

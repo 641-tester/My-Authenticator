@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Copyright (c) 2025 Proton AG
+  ~ This file is part of Proton AG and Proton Authenticator.
+  ~
+  ~ Proton Authenticator is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU General Public License as published by
+  ~ the Free Software Foundation, either version 3 of the License, or
+  ~ (at your option) any later version.
+  ~
+  ~ Proton Authenticator is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+  ~ GNU General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU General Public License
+  ~ along with Proton Authenticator.  If not, see <https://www.gnu.org/licenses/>.
+  -->
+<resources>
+  <string name="home_empty_title">Nenhum código ainda</string>
+  <string name="home_empty_description">Proteja suas contas com uma camada extra de segurança.</string>
+  <string name="home_empty_action_primary">Criar novo código</string>
+  <string name="home_empty_action_import_codes">Importar códigos</string>
+  <string name="home_empty_search_title">Nenhum resultado encontrado</string>
+  <string name="home_empty_search_subtitle">Tente pesquisar com uma ortografia ou palavras-chave diferentes.</string>
+  <string name="home_entries_no_issuer">Nenhum emissor</string>
+  <string name="home_snackbar_message_entry_copied">Entrada copiada</string>
+  <string name="home_snackbar_message_entry_rearrange_failed">Ocorreu um erro ao reorganizar a entrada</string>
+  <string name="home_snackbar_message_entry_sync_disabled">A sincronização do dispositivo está desativada</string>
+  <string name="home_snackbar_message_entry_sync_unauthorized">A sincronização foi desativada. Faça login em sua conta Proton novamente.</string>
+  <string name="home_snackbar_message_entry_sync_failed">Houve um erro ao sincronizar as entradas</string>
+  <string name="backups_password_alert_dialog_title">Backup criptografado está disponível agora</string>
+  <string name="backups_password_alert_dialog_message">Para maior segurança, o backup automático não criptografado foi desativado. Você pode reativá-lo nas Configurações.</string>
+  <string name="backups_password_alert_dialog_warning">Você tem algum(ns) backup(s) no seu dispositivo. Certifique-se de removê-los.</string>
+  <string name="backups_password_alert_dialog_got_it">Entendi</string>
+</resources>

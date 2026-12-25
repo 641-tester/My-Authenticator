@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Copyright (c) 2025 Proton AG
+  ~ This file is part of Proton AG and Proton Authenticator.
+  ~
+  ~ Proton Authenticator is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU General Public License as published by
+  ~ the Free Software Foundation, either version 3 of the License, or
+  ~ (at your option) any later version.
+  ~
+  ~ Proton Authenticator is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+  ~ GNU General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU General Public License
+  ~ along with Proton Authenticator.  If not, see <https://www.gnu.org/licenses/>.
+  -->
+<resources>
+  <string name="home_empty_title">Aún no hay códigos</string>
+  <string name="home_empty_description">Proteja sus cuentas con una capa adicional de seguridad.</string>
+  <string name="home_empty_action_primary">Crear nuevo código</string>
+  <string name="home_empty_action_import_codes">Importar códigos</string>
+  <string name="home_empty_search_title">No se encontraron resultados</string>
+  <string name="home_empty_search_subtitle">Intente buscar con una ortografía o palabras clave diferentes.</string>
+  <string name="home_entries_no_issuer">Sin emisor</string>
+  <string name="home_snackbar_message_entry_copied">Entrada copiada</string>
+  <string name="home_snackbar_message_entry_rearrange_failed">Hubo un error al reorganizar la entrada.</string>
+  <string name="home_snackbar_message_entry_sync_disabled">La sincronización del dispositivo está desactivada.</string>
+  <string name="home_snackbar_message_entry_sync_unauthorized">La sincronización se ha desactivado. Vuelva a iniciar sesión en su cuenta de Proton.</string>
+  <string name="home_snackbar_message_entry_sync_failed">Hubo un error al sincronizar las entradas.</string>
+  <string name="backups_password_alert_dialog_title">La copia de seguridad cifrada ya está disponible.</string>
+  <string name="backups_password_alert_dialog_message">Para mayor seguridad, se desactivó la copia de seguridad automática sin cifrar. Puede volver a activarla en los ajustes.</string>
+  <string name="backups_password_alert_dialog_warning">Tiene copias de seguridad en su dispositivo. Asegúrese de eliminarlas.</string>
+  <string name="backups_password_alert_dialog_got_it">Entendido</string>
+</resources>

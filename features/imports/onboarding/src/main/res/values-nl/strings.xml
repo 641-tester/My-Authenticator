@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Copyright (c) 2025 Proton AG
+  ~ This file is part of Proton AG and Proton Authenticator.
+  ~
+  ~ Proton Authenticator is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU General Public License as published by
+  ~ the Free Software Foundation, either version 3 of the License, or
+  ~ (at your option) any later version.
+  ~
+  ~ Proton Authenticator is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+  ~ GNU General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU General Public License
+  ~ along with Proton Authenticator.  If not, see <https://www.gnu.org/licenses/>.
+  -->
+<resources>
+  <string name="imports_onboarding_title_supported">Importeer codes uit %1$s</string>
+  <string name="imports_onboarding_title_unsupported">Geen export beschikbaar</string>
+  <string-array name="imports_onboarding_google_steps_v2">
+    <item>Ga naar \"Instellingen &gt; Accounts overzetten &gt; Accounts exporteren\"</item>
+    <item>Hiermee worden één of meer QR-codes aangemaakt die u hier kunt gebruiken.</item>
+  </string-array>
+  <string-array name="imports_onboarding_2fas_steps_v2">
+    <item>Ga naar \"Instellingen &gt; 2FAS Backup &gt; Exporteren\"</item>
+    <item>Hiermee wordt een 2fas-bestand aangemaakt dat u hier kunt gebruiken.</item>
+  </string-array>
+  <string-array name="imports_onboarding_aegis_steps_v2">
+    <item>Ga naar \"Instellingen &gt; Importeren en exporteren &gt; Exporteren\"</item>
+    <item>Hiermee wordt een JSON-bestand aangemaakt dat u hier kunt gebruiken.</item>
+  </string-array>
+  <string-array name="imports_onboarding_bitwarden_steps_v2">
+    <item>Ga naar \"Instellingen &gt; Exporteren\"</item>
+    <item>Hiermee wordt een JSON-bestand aangemaakt dat u hier kunt gebruiken.</item>
+  </string-array>
+  <string-array name="imports_onboarding_ente_steps_v2">
+    <item>Ga naar \"Instellingen &gt; Gegevens &gt; Codes exporteren\"</item>
+    <item>Kies \"Platte tekst\", hiermee wordt een TXT-bestand aangemaakt dat u hier kunt gebruiken.</item>
+  </string-array>
+  <string-array name="imports_onboarding_lastpass_steps_v2">
+    <item>Ga naar \"Instellingen &gt; Accounts overzetten &gt; Accounts naar bestand exporteren\"</item>
+    <item>Hiermee wordt een JSON-bestand aangemaakt dat u hier kunt gebruiken.</item>
+  </string-array>
+  <string-array name="imports_onboarding_proton_authenticator_steps_v2">
+    <item>Ga naar \"Instellingen &gt; Exporteren\"</item>
+    <item>Hiermee wordt een JSON-bestand aangemaakt dat u hier kunt gebruiken.</item>
+  </string-array>
+  <string-array name="imports_onboarding_proton_pass_steps">
+    <item>Ga in de Proton Pass-extensie, web- of desktop-app naar \"Instellingen &gt; Exporteren\"</item>
+    <item>Zorg ervoor dat u het \"zip-formaat zonder bestandsbijlagen\" kiest.</item>
+    <item>Hiermee wordt een zipbestand aangemaakt dat u hier kunt gebruiken.</item>
+  </string-array>
+  <string-array name="imports_onboarding_unsupported_steps">
+    <item>Helaas ondersteunt %1$s momenteel geen gegevensexport vanuit hun app. Overweeg contact op te nemen met %1$s om deze functie aan te vragen.</item>
+    <item>Importeer uw gegevens voorlopig handmatig.</item>
+  </string-array>
+  <string name="imports_onboarding_help_link">Meer hulp nodig?</string>
+</resources>

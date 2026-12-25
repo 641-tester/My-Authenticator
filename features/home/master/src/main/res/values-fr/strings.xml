@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Copyright (c) 2025 Proton AG
+  ~ This file is part of Proton AG and Proton Authenticator.
+  ~
+  ~ Proton Authenticator is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU General Public License as published by
+  ~ the Free Software Foundation, either version 3 of the License, or
+  ~ (at your option) any later version.
+  ~
+  ~ Proton Authenticator is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+  ~ GNU General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU General Public License
+  ~ along with Proton Authenticator.  If not, see <https://www.gnu.org/licenses/>.
+  -->
+<resources>
+  <string name="home_empty_title">Pas encore de codes</string>
+  <string name="home_empty_description">Protégez vos comptes avec une couche de sécurité supplémentaire.</string>
+  <string name="home_empty_action_primary">Créer un code</string>
+  <string name="home_empty_action_import_codes">Importer des codes</string>
+  <string name="home_empty_search_title">Aucun résultat n\'a été trouvé.</string>
+  <string name="home_empty_search_subtitle">Essayez d\'effectuer une recherche en utilisant une autre orthographe ou d\'autres mots-clés.</string>
+  <string name="home_entries_no_issuer">Sans émetteur</string>
+  <string name="home_snackbar_message_entry_copied">Entrée copiée</string>
+  <string name="home_snackbar_message_entry_rearrange_failed">Une erreur s\'est produite lors de la réorganisation de l\'entrée</string>
+  <string name="home_snackbar_message_entry_sync_disabled">La synchronisation de l\'appareil est désactivée</string>
+  <string name="home_snackbar_message_entry_sync_unauthorized">La synchronisation a été désactivée. Veuillez vous reconnecter à votre compte Proton.</string>
+  <string name="home_snackbar_message_entry_sync_failed">Une erreur s\'est produite lors de la synchronisation des entrées</string>
+  <string name="backups_password_alert_dialog_title">La sauvegarde chiffrée est maintenant disponible</string>
+  <string name="backups_password_alert_dialog_message">Pour plus de sécurité, la sauvegarde automatique non chiffrée a été désactivée. Vous pouvez la réactiver dans les Paramètres.</string>
+  <string name="backups_password_alert_dialog_warning">Vous avez des sauvegardes sur votre appareil. Veillez à les supprimer.</string>
+  <string name="backups_password_alert_dialog_got_it">J\'ai compris</string>
+</resources>

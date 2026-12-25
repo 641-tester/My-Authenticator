@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Copyright (c) 2025 Proton AG
+  ~ This file is part of Proton AG and Proton Authenticator.
+  ~
+  ~ Proton Authenticator is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU General Public License as published by
+  ~ the Free Software Foundation, either version 3 of the License, or
+  ~ (at your option) any later version.
+  ~
+  ~ Proton Authenticator is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+  ~ GNU General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU General Public License
+  ~ along with Proton Authenticator.  If not, see <https://www.gnu.org/licenses/>.
+  -->
+<resources>
+  <string name="home_empty_title">Nog geen codes</string>
+  <string name="home_empty_description">Bescherm uw accounts met een extra beveiligingslaag.</string>
+  <string name="home_empty_action_primary">Maak een nieuwe code aan</string>
+  <string name="home_empty_action_import_codes">Codes importeren</string>
+  <string name="home_empty_search_title">Geen resultaten gevonden</string>
+  <string name="home_empty_search_subtitle">Probeer te zoeken met een andere spelling of andere trefwoorden.</string>
+  <string name="home_entries_no_issuer">Geen uitgever</string>
+  <string name="home_snackbar_message_entry_copied">Vermelding gekopieerd</string>
+  <string name="home_snackbar_message_entry_rearrange_failed">Er is een fout opgetreden bij het herschikken van de vermelding</string>
+  <string name="home_snackbar_message_entry_sync_disabled">Apparaatsynchronisatie is uitgeschakeld</string>
+  <string name="home_snackbar_message_entry_sync_unauthorized">De synchronisatie is uitgeschakeld. Meld u opnieuw aan bij uw Proton-account.</string>
+  <string name="home_snackbar_message_entry_sync_failed">Er is een fout opgetreden bij het synchroniseren van de vermeldingen</string>
+  <string name="backups_password_alert_dialog_title">Versleutelde backup is nu beschikbaar</string>
+  <string name="backups_password_alert_dialog_message">Voor geavanceerde beveiliging, automatische niet-versleutelde back-ups zijn uitgeschakeld. U kan deze terug aanzetten in de Instellingen.</string>
+  <string name="backups_password_alert_dialog_warning">Er staan back-ups op uw apparaat. Zorg ervoor dat u deze verwijdert.</string>
+  <string name="backups_password_alert_dialog_got_it">Ik snap het</string>
+</resources>

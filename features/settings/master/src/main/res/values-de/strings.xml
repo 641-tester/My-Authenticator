@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Copyright (c) 2025 Proton AG
+  ~ This file is part of Proton AG and Proton Authenticator.
+  ~
+  ~ Proton Authenticator is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU General Public License as published by
+  ~ the Free Software Foundation, either version 3 of the License, or
+  ~ (at your option) any later version.
+  ~
+  ~ Proton Authenticator is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+  ~ GNU General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU General Public License
+  ~ along with Proton Authenticator.  If not, see <https://www.gnu.org/licenses/>.
+  -->
+<resources>
+  <string name="settings_screen_title">Einstellungen</string>
+  <string name="settings_pass_banner_description">Speichere sichere, eindeutige Passwörter, um Identitätsdiebstahl und Datenlecks zu vermeiden.</string>
+  <string name="settings_security_section">Sicherheit</string>
+  <string name="settings_security_title_backups">Sicherungen</string>
+  <string name="settings_security_title_sync">Synchronisierung zwischen Geräten</string>
+  <string name="settings_security_description_sync" comment="The placeholder will be replaced with either username or email. (e.g. Account: user@email.com)">Konto: %1$s</string>
+  <string name="settings_security_title_lock">App-Sperre</string>
+  <string name="settings_security_title_lock_option_biometric">Biometrie</string>
+  <string name="settings_security_title_lock_option_none">Keine</string>
+  <string name="settings_security_title_hide_codes">Codes ausblenden</string>
+  <string name="settings_security_title_allow_screenshots">Bildschirmfotos erlauben</string>
+  <string name="settings_security_lock_enable_title">Entsperren aktivieren</string>
+  <string name="settings_security_lock_enable_subtitle">Der App-Zugriffsschutz wird aktiviert</string>
+  <string name="settings_security_lock_disable_title">Entsperren deaktivieren</string>
+  <string name="settings_security_lock_disable_subtitle">Der App-Zugriffsschutz wird deaktiviert</string>
+  <string name="settings_appearance_section">Erscheinungsbild</string>
+  <string name="settings_appearance_title_theme">Farbschema</string>
+  <string name="settings_appearance_title_theme_option_dark">Dunkel</string>
+  <string name="settings_appearance_title_theme_option_light">Hell</string>
+  <string name="settings_appearance_title_theme_option_system">System</string>
+  <string name="settings_appearance_title_search_bar_position">Position der Suchleiste</string>
+  <string name="settings_appearance_title_search_bar_position_option_bottom">Unten</string>
+  <string name="settings_appearance_title_search_bar_position_option_top">Oben</string>
+  <string name="settings_appearance_title_digit_style">Ziffernstil</string>
+  <string name="settings_appearance_title_digit_style_option_plain">Ohne Rahmen</string>
+  <string name="settings_appearance_title_digit_style_option_boxes">Kästchen</string>
+  <string name="settings_appearance_title_sorting">Sortieren</string>
+  <string name="settings_appearance_title_sorting_option_created_asc">Älteste</string>
+  <string name="settings_appearance_title_sorting_option_created_desc">Neueste</string>
+  <string name="settings_appearance_title_sorting_option_issuer_asc">Herausgeber (A - Z)</string>
+  <string name="settings_appearance_title_sorting_option_issuer_desc">Herausgeber (Z - A)</string>
+  <string name="settings_appearance_title_sorting_option_manual">Manuell</string>
+  <string name="settings_appearance_title_animate_code_change">Codeänderung animieren</string>
+  <string name="settings_privacy_section">Datenschutz</string>
+  <string name="settings_privacy_title_web_icons">Web-Symbole verwenden</string>
+  <string name="settings_data_management_section">Deine Daten verwalten</string>
+  <string name="settings_data_management_title_import">Importieren</string>
+  <string name="settings_data_management_title_export">Exportieren</string>
+  <string name="settings_support_section">Support</string>
+  <string name="settings_support_title_how_to">So verwendest du den Proton Authenticator</string>
+  <string name="settings_support_title_feedback">Feedback</string>
+  <string name="settings_application_section">Anwendung</string>
+  <string name="settings_application_title_view_logs">Protokolle anzeigen</string>
+  <string name="settings_application_title_anonymous_telemetry">Nutzungsverhalten anonym teilen</string>
+  <string name="settings_application_title_anonymous_crashes">Absturzberichte anonym teilen</string>
+  <string name="settings_discover_section">Proton entdecken</string>
+  <string name="settings_discover_pass_description">Speichere sichere, eindeutige Passwörter, um Identitätsdiebstahl und Datenlecks zu vermeiden.</string>
+  <string name="settings_discover_vpn_description">Surfe, ohne dass dein digitales Verhalten verfolgt wird, und greife auf blockierte Inhalte zu.</string>
+  <string name="settings_discover_mail_description">Schütze deinen Posteingang vor Spam, Tracking und gezielter Werbung.</string>
+  <string name="settings_discover_calendar_description">Organisiere deinen Zeitplan und behalte deine Pläne für dich.</string>
+  <string name="settings_discover_drive_description">Gib deinen wertvollen Fotos und Dateien das sichere Zuhause, das sie verdienen.</string>
+  <string name="settings_spread_the_word_section">Erzähl es weiter</string>
+  <string name="settings_spread_the_word_title_tell_a_friend">Erzähle es einem Freund</string>
+  <string name="settings_spread_the_word_title_rate">Proton Authenticator bewerten</string>
+  <string name="settings_spread_the_word_share_message">Ich nutze Proton Authenticator für die sichere Zwei-Faktor-Authentifizierung. Probiere es aus: https://proton.me/authenticator/download</string>
+  <string name="settings_app_version" comment="The placeholder will be replaced with the app version number. (e.g. Version 1.0.0)">Version %1$s</string>
+  <string name="settings_snackbar_message_anonymous_data_sharing_error">Bei der Aktualisierung der anonymen Datenfreigabe ist ein Fehler aufgetreten</string>
+  <string name="settings_snackbar_message_biometric_error">Bei der biometrischen Authentifizierung ist ein Fehler aufgetreten.</string>
+  <string name="settings_snackbar_message_update_error">Beim Aktualisieren der Einstellungen ist ein Fehler aufgetreten.</string>
+</resources>

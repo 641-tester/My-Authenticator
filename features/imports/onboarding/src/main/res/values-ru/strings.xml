@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Copyright (c) 2025 Proton AG
+  ~ This file is part of Proton AG and Proton Authenticator.
+  ~
+  ~ Proton Authenticator is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU General Public License as published by
+  ~ the Free Software Foundation, either version 3 of the License, or
+  ~ (at your option) any later version.
+  ~
+  ~ Proton Authenticator is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+  ~ GNU General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU General Public License
+  ~ along with Proton Authenticator.  If not, see <https://www.gnu.org/licenses/>.
+  -->
+<resources>
+  <string name="imports_onboarding_title_supported">Импортировать коды из %1$s</string>
+  <string name="imports_onboarding_title_unsupported">Экспорт недоступен</string>
+  <string-array name="imports_onboarding_google_steps_v2">
+    <item>Перейдите в «Настройки &gt; Перенос аккаунтов &gt; Экспорт аккаунтов»</item>
+    <item>Будет создан один или несколько QR-кодов, которые можно использовать здесь.</item>
+  </string-array>
+  <string-array name="imports_onboarding_2fas_steps_v2">
+    <item>Перейдите в «Настройки &gt; 2FAS Backup &gt; Экспорт»</item>
+    <item>Будет создан файл 2fas, который можно использовать здесь.</item>
+  </string-array>
+  <string-array name="imports_onboarding_aegis_steps_v2">
+    <item>Перейдите в «Настройки &gt; Импорт и экспорт &gt; Экспорт»</item>
+    <item>Будет создан файл Json, который можно использовать здесь.</item>
+  </string-array>
+  <string-array name="imports_onboarding_bitwarden_steps_v2">
+    <item>Перейдите в «Настройки &gt; Экспорт»</item>
+    <item>Будет создан файл Json, который можно использовать здесь.</item>
+  </string-array>
+  <string-array name="imports_onboarding_ente_steps_v2">
+    <item>Перейдите в «Настройки &gt; Данные &gt; Экспорт кодов»</item>
+    <item>Выберите «Обычный текст», после чего будет создан TXT-файл, который можно использовать здесь.</item>
+  </string-array>
+  <string-array name="imports_onboarding_lastpass_steps_v2">
+    <item>Перейдите в «Настройки &gt; Перенос аккаунтов &gt; Экспорт аккаунтов в файл»</item>
+    <item>Будет создан Json-файл, который можно использовать здесь.</item>
+  </string-array>
+  <string-array name="imports_onboarding_proton_authenticator_steps_v2">
+    <item>Перейдите в «Настройки &gt; Экспорт»</item>
+    <item>Будет создан файл Json, который можно использовать здесь.</item>
+  </string-array>
+  <string-array name="imports_onboarding_proton_pass_steps">
+    <item>В расширении, веб- или компьютерном приложении Proton Pass перейдите в «Настройки &gt; Экспорт»</item>
+    <item>Выберите «формат zip без вложенных файлов».</item>
+    <item>Будет создан ZIP-файл, который можно использовать здесь.</item>
+  </string-array>
+  <string-array name="imports_onboarding_unsupported_steps">
+    <item>%1$s в настоящее время не поддерживает экспорт данных из своего приложения. Свяжитесь с %1$s, чтобы запросить эту функцию.</item>
+    <item>Пожалуйста, импортируйте данные вручную пока что.</item>
+  </string-array>
+  <string name="imports_onboarding_help_link">Нужна дополнительная помощь?</string>
+</resources>

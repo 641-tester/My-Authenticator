@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ Copyright (c) 2025 Proton AG
+  ~ This file is part of Proton AG and Proton Authenticator.
+  ~
+  ~ Proton Authenticator is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU General Public License as published by
+  ~ the Free Software Foundation, either version 3 of the License, or
+  ~ (at your option) any later version.
+  ~
+  ~ Proton Authenticator is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+  ~ GNU General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU General Public License
+  ~ along with Proton Authenticator.  If not, see <https://www.gnu.org/licenses/>.
+  -->
+
+<resources>
+    <string name="imports_onboarding_title_supported">Import codes from %1$s</string>
+    <string name="imports_onboarding_title_unsupported">No export available</string>
+
+    <string-array name="imports_onboarding_google_steps_v2">
+        <item>Please go to \"Settings > Transfer accounts > Export accounts\"</item>
+        <item>This will create one or more QR codes that you can use here.</item>
+    </string-array>
+
+    <string-array name="imports_onboarding_2fas_steps_v2">
+        <item>Please go to \"Settings > 2FAS Backup > Export\"</item>
+        <item>This will create a 2fas file that you can use here.</item>
+    </string-array>
+
+    <string-array name="imports_onboarding_aegis_steps_v2">
+        <item>Please go to \"Settings > Import &amp; Export > Export\"</item>
+        <item>This will create a Json file that you can use here.</item>
+    </string-array>
+
+    <string-array name="imports_onboarding_bitwarden_steps_v2">
+        <item>Please go to \"Settings > Export\"</item>
+        <item>This will create a Json file that you can use here.</item>
+    </string-array>
+
+    <string-array name="imports_onboarding_ente_steps_v2">
+        <item>Please go to \"Settings > Data > Export codes\"</item>
+        <item>Choose \"Plain text\", this will create a txt file that you can use here.</item>
+    </string-array>
+
+    <string-array name="imports_onboarding_lastpass_steps_v2">
+        <item>Please go to \"Settings > Transfer accounts > Export accounts to file\"</item>
+        <item>This will create a Json file that you can use here.</item>
+    </string-array>
+
+    <string-array name="imports_onboarding_proton_authenticator_steps_v2">
+        <item>Please go \"Settings > Export\"</item>
+        <item>This will create a Json file that you can use here.</item>
+    </string-array>
+
+    <string-array name="imports_onboarding_proton_pass_steps">
+        <item>In Proton Pass extension, web or desktop app, go to \"Settings > Export\"</item>
+        <item>Make sure to choose the \"zip format without file attachments\".</item>
+        <item>This will create a zip file that you can use here.</item>
+    </string-array>
+
+    <string-array name="imports_onboarding_unsupported_steps">
+        <item>Unfortunately, %1$s doesn’t currently support exporting data from their app. Consider contacting %1$s to request this feature.</item>
+        <item>Please import your data manually for now.</item>
+    </string-array>
+
+    <string name="imports_onboarding_help_link">Need more help?</string>
+</resources>

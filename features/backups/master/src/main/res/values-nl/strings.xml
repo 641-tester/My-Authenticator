@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Copyright (c) 2025 Proton AG
+  ~ This file is part of Proton AG and Proton Authenticator.
+  ~
+  ~ Proton Authenticator is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU General Public License as published by
+  ~ the Free Software Foundation, either version 3 of the License, or
+  ~ (at your option) any later version.
+  ~
+  ~ Proton Authenticator is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+  ~ GNU General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU General Public License
+  ~ along with Proton Authenticator.  If not, see <https://www.gnu.org/licenses/>.
+  -->
+<resources>
+  <string name="backups_screen_title">Back-ups</string>
+  <string name="backups_automatic_backups_title">Automatische back-ups</string>
+  <string name="backups_notifications_permission_dialog_title">Back-up notificaties</string>
+  <string name="backups_notifications_permission_dialog_explanation">De app heeft notificatie toelating nodig om u te informeren wanneer er een back-up van uw gegevens wordt gemaakt</string>
+  <string name="backups_notifications_permission_dialog_allow">Toestaan</string>
+  <string name="backups_notifications_permission_dialog_deny">Sla over (niet aanbevolen)</string>
+  <string name="backups_automatic_backups_location_title">Maplocatie</string>
+  <string name="backups_frequency_title">Frequentie</string>
+  <string name="backups_frequency_option_daily">Dagelijks</string>
+  <string name="backups_frequency_option_weekly">Wekelijks</string>
+  <string name="backups_frequency_option_monthly">Maandelijks</string>
+  <string name="backups_backup_now_button">Nu back-up maken</string>
+  <string name="backups_last_backup_description" comment="Placeholder will be replaced with the date of the last backup (e.g. Last backup: Today, 11:42)">Laatste back-up: %1$s</string>
+  <plurals name="backups_backup_count_description">
+    <item quantity="one">Alleen de laatste back-up wordt bewaard.</item>
+    <item quantity="other">Alleen de laatste %1$d back-ups worden bewaard.</item>
+  </plurals>
+  <string name="backups_snackbar_message_backup_success">Back-up succesvol aangemaakt</string>
+  <string name="backups_snackbar_message_update_error">Er is een fout opgetreden bij het bijwerken van de back-upconfiguratie</string>
+  <string name="backups_snackbar_message_folder_not_supported">Deze map ondersteunt geen back-ups. Selecteer alstublieft een andere locatie.</string>
+  <string name="backups_password_alert_dialog_title">Versleutelde backup is nu beschikbaar</string>
+  <string name="backups_password_alert_dialog_message">Voor geavanceerde beveiliging, automatische niet-versleutelde back-ups zijn uitgeschakeld. U kan deze terug aanzetten in de Instellingen.</string>
+  <string name="backups_password_alert_dialog_warning">Er staan back-ups op uw apparaat. Zorg ervoor dat u deze verwijdert.</string>
+  <string name="backups_password_alert_dialog_got_it">Ik snap het</string>
+</resources>

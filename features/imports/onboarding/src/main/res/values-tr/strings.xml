@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Copyright (c) 2025 Proton AG
+  ~ This file is part of Proton AG and Proton Authenticator.
+  ~
+  ~ Proton Authenticator is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU General Public License as published by
+  ~ the Free Software Foundation, either version 3 of the License, or
+  ~ (at your option) any later version.
+  ~
+  ~ Proton Authenticator is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+  ~ GNU General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU General Public License
+  ~ along with Proton Authenticator.  If not, see <https://www.gnu.org/licenses/>.
+  -->
+<resources>
+  <string name="imports_onboarding_title_supported">Kodları %1$s üzerinden içe aktar</string>
+  <string name="imports_onboarding_title_unsupported">Herhangi bir dışa aktarma yok</string>
+  <string-array name="imports_onboarding_google_steps_v2">
+    <item>Lütfen \"Ayarlar &gt; Hesapları aktar &gt; Hesapları dışa aktar\" bölümüne gidin</item>
+    <item>Böyleceburada kullanabileceğiniz bir veya birkaç kare kod oluşturabilirsiniz.</item>
+  </string-array>
+  <string-array name="imports_onboarding_2fas_steps_v2">
+    <item>Lütfen \"Ayarlar &gt; 2FAS yedekleme &gt; Dışa aktar\" bölümüne gidin</item>
+    <item>Böylece burada kullanabileceğiniz bir 2fas dosyası oluşturabilirsiniz.</item>
+  </string-array>
+  <string-array name="imports_onboarding_aegis_steps_v2">
+    <item>Lütfen \"Ayarlar &gt; İçe ve dışa aktar &gt; Dışa aktar\" bölümüne gidin</item>
+    <item>Böylece burada kullanabileceğiniz bir JSON dosyası oluşturabilirsiniz.</item>
+  </string-array>
+  <string-array name="imports_onboarding_bitwarden_steps_v2">
+    <item>Lütfen \"Ayarlar &gt; Dışa aktar\" bölümüne gidin</item>
+    <item>Böylece burada kullanabileceğiniz bir JSON dosyası oluşturabilirsiniz.</item>
+  </string-array>
+  <string-array name="imports_onboarding_ente_steps_v2">
+    <item>Lütfen \"Ayarlar &gt; Veri &gt; Kodları dışa aktar\" bölümüne gidin</item>
+    <item>\"Düz metin\" seçeneğini seçin. Böylece burada kullanabileceğiniz bir txt dosyası oluşturabilirsiniz.</item>
+  </string-array>
+  <string-array name="imports_onboarding_lastpass_steps_v2">
+    <item>Lütfen \"Ayarlar &gt; Hesapları aktar &gt; Hesapları dosyaya aktar\" bölümüne gidin</item>
+    <item>Böylece burada kullanabileceğiniz bir JSON dosyası oluşturabilirsiniz.</item>
+  </string-array>
+  <string-array name="imports_onboarding_proton_authenticator_steps_v2">
+    <item>Lütfen \"Ayarlar &gt; Dışa aktar\" bölümüne gidin</item>
+    <item>Böylece burada kullanabileceğiniz bir JSON dosyası oluşturabilirsiniz.</item>
+  </string-array>
+  <string-array name="imports_onboarding_proton_pass_steps">
+    <item>Proton Pass eklentisinde, internet veya bilgisayar uygulamasında \"Ayarlar &gt; Dışa aktar\" bölümüne gidin</item>
+    <item>\"Dosya ekleri olmayan zip biçimi\" seçeneğini seçtiğinizden emin olun.</item>
+    <item>Böylece burada kullanabileceğiniz bir zip dosyası oluşturabilirsiniz.</item>
+  </string-array>
+  <string-array name="imports_onboarding_unsupported_steps">
+    <item>Ne yazık ki, %1$s şu anda uygulamalarından verileri dışa aktarmayı desteklemiyor. Bu özelliği istemek için lütfen %1$s ile görüşmeyi düşünebilirsiniz.</item>
+    <item>Lütfen şimdilik verilerinizi el ile içe aktarın.</item>
+  </string-array>
+  <string name="imports_onboarding_help_link">Daha fazla yardım mı gerekli?</string>
+</resources>

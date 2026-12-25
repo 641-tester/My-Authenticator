@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Copyright (c) 2025 Proton AG
+  ~ This file is part of Proton AG and Proton Authenticator.
+  ~
+  ~ Proton Authenticator is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU General Public License as published by
+  ~ the Free Software Foundation, either version 3 of the License, or
+  ~ (at your option) any later version.
+  ~
+  ~ Proton Authenticator is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+  ~ GNU General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU General Public License
+  ~ along with Proton Authenticator.  If not, see <https://www.gnu.org/licenses/>.
+  -->
+<resources>
+  <string name="backups_screen_title">Kopie zapasowe</string>
+  <string name="backups_automatic_backups_title">Automatyczne kopie zapasowe</string>
+  <string name="backups_notifications_permission_dialog_title">Powiadomienia o kopii zapasowej</string>
+  <string name="backups_notifications_permission_dialog_explanation">Ta aplikacja wymaga zezwoleń notyfikacji, żeby poinformować cię kiedy kopia twoich danych zostaje stworzona</string>
+  <string name="backups_notifications_permission_dialog_allow">Zezwól</string>
+  <string name="backups_notifications_permission_dialog_deny">Pomiń (niezalecane)</string>
+  <string name="backups_automatic_backups_location_title">Lokalizacja folderu</string>
+  <string name="backups_frequency_title">Częstotliwość</string>
+  <string name="backups_frequency_option_daily">Codziennie</string>
+  <string name="backups_frequency_option_weekly">Co tydzień</string>
+  <string name="backups_frequency_option_monthly">Co miesiąc</string>
+  <string name="backups_backup_now_button">Utwórz kopię zapasową teraz</string>
+  <string name="backups_last_backup_description" comment="Placeholder will be replaced with the date of the last backup (e.g. Last backup: Today, 11:42)">Ostatnia kopia zapasowa: %1$s</string>
+  <plurals name="backups_backup_count_description">
+    <item quantity="one">Zachowywana jest tylko ostatnia kopia zapasowa.</item>
+    <item quantity="few">Only the last %1$d backups are kept.</item>
+    <item quantity="many">Only the last %1$d backups are kept.</item>
+    <item quantity="other">Only the last %1$d backups are kept.</item>
+  </plurals>
+  <string name="backups_snackbar_message_backup_success">Kopia zapasowa została pomyślnie utworzona</string>
+  <string name="backups_snackbar_message_update_error">Wystąpił błąd podczas aktualizowania konfiguracji kopii zapasowej</string>
+  <string name="backups_snackbar_message_folder_not_supported">Ten folder nie może być użyty do kopii zapasowej. Proszę wybrać inną lokalizację.</string>
+  <string name="backups_password_alert_dialog_title">Encrypted backup is now available</string>
+  <string name="backups_password_alert_dialog_message">For enhanced security, automatic non-encrypted backup has been disabled. You can re-enable it in the Settings.</string>
+  <string name="backups_password_alert_dialog_warning">You have some backup(s) on your device. Make sure to remove them.</string>
+  <string name="backups_password_alert_dialog_got_it">Got it</string>
+</resources>

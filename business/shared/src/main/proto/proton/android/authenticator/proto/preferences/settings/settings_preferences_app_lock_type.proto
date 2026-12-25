@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "proton.android.authenticator.proto.preferences.settings";
+option java_multiple_files = true;
+
+enum SettingsPreferencesAppLockType {
+  SETTINGS_APP_LOCK_TYPE_NONE = 0;
+  SETTINGS_APP_LOCK_TYPE_BIOMETRIC = 1;
+}
